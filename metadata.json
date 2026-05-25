@@ -1,0 +1,6 @@
+{
+  "name": "Interactive AI Sandbox",
+  "description": "一个综合而高雅的全栈演示开发沙盒，生动展现了先进的 Gemini 大模型特性：实时搜索接地 (Grounding Search)、深度多模态图像解码、以及由严格 JSON Schema 护航的结构化数据提取契约。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
